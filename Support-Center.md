@@ -2,12 +2,12 @@
 
 # Receiving Support
 
-First off, sorry you’re having issues with Metrics!
+First off, sorry you’re having issues with Multiqueue!
 
-The best way to receive support as soon as possible is to contact the official support email with your question: fillips.stamens0i@icloud.com. I will do my best to get back to you as soon as I can!
+The best way to receive support as soon as possible is to contact the official support email with your question: brook.patten_0n@icloud.com. I will do my best to get back to you as soon as I can!
 
 # Leaving Feedback
 
-If you’d like to leave general feedback of any kind, please use the same email (fillips.stamens0i@icloud.com) - as with support mail, I will be sure to reply as soon as I am able!
+If you’d like to leave general feedback of any kind, please use the same email (brook.patten_0n@icloud.com) - as with support mail, I will be sure to reply as soon as I am able!
 
-You can also provide feedback by leaving a review on the app’s [App Store page](https://apps.apple.com/us/app/metrics-for-product-zone/id1581284514?action=write-review) - both star reviews and comments are always appreciated! :)
+You can also provide feedback by leaving a review on the app’s [App Store page](https://apps.apple.com/us/app/multiqueue/id1604105691?action=write-review) - both star reviews and comments are always appreciated! :)
